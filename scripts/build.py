@@ -113,6 +113,7 @@ def inn_page(site, area, y):
 <h1>{e(y["name"])} <span lang="ja">{e(y["ja"])}</span></h1>
 <p class="lead">{e(y["lead"])}</p>
 <p class="src">{rating_line(y["google"])}</p>
+{f'<p class="src">{e(y["other_languages"])}</p>' if y.get("other_languages") else ""}
 <h2>What guests keep praising</h2><ul>{li(y["good"])}</ul>
 <h2>What might not suit you</h2><ul>{li(y["caveat"])}</ul>
 <h2>Travelling alone</h2><p>{e(y["solo"])}</p>
