@@ -87,8 +87,37 @@
     },
     {
       "slug": "ryokan-chaume",
-      "status": "todo",
-      "ja": "旅館 茶梅"
+      "status": "ready",
+      "ja": "旅館 茶梅",
+      "name": "Ryokan Chaume",
+      "where": "Ōmishima Island, Imabari (Ehime)",
+      "lead": "An old, family-run inn on the approach to Ōmishima’s great shrine. Guests praise course after course of local fish, and the warm, thoughtful family who run it.",
+      "google": {
+        "score": "4.5",
+        "count": 163,
+        "checked": "2026-12-17",
+        "read": "24 Japanese-language reviews from overnight guests (2 of them from Tripadvisor); 10 are from the last 2 years, the rest up to 11 years old. We left out 4 reviews from lunch or wedding guests, and reviews in other languages"
+      },
+      "other_languages": "Among the reviews we looked at on Google Maps, 16 were in English (4 of them from Trip.com) and 3 in Chinese — all 5 stars except one with 3 stars. Guests from abroad like it too. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Dinner and breakfast built around fresh local fish: sashimi, grilled, simmered and fried fish, soup and sea-bream rice. Guests call it delicious and very filling.",
+        "Leftover sea-bream rice is made into rice balls for your breakfast (two reviews).",
+        "Warm, homely welcome. Guests mention the landlady, her daughter and the staff by name and say they felt looked after from arrival to departure.",
+        "The inn drives you to Mare Grassia Ōmishima, a nearby sea-water hot-spring bath, with free tickets and a bath set, and picks you up again.",
+        "Good for cyclists: a lockable garage for bikes, and the staff dry wet rain gear and shoes overnight (three reviews).",
+        "Small touches: fresh flowers in the rooms and corridors, and on two guests’ dinner trays a haiku handwritten by the landlady.",
+        "Old but clean and cared for.",
+        "Dinner can be at a table with chairs if you find sitting on tatami hard (two reviews)."
+      ],
+      "caveat": [
+        "An old building with a Shōwa-era feel. Two guests felt it is more about the food than the stay.",
+        "No view from the rooms (two reviews).",
+        "Dinner is at a set time (6 or 6:30 pm). With the hot-spring trip in between, two guests found the evening a little rushed.",
+        "The inn’s own shared bath is small; most guests use the hot-spring bath instead."
+      ],
+      "solo": "The Japanese-language reviews we read are from couples, families and friends. We did not find one from a guest travelling alone.",
+      "access": "On the approach road to Ōyamazumi Shrine on Ōmishima Island (Shimanami Kaido), a short walk to the shrine. A convenience store is about 5 minutes away on foot (three reviews). The hot-spring bath is a short drive; the inn takes you. The inn also serves lunch to non-guests (three reviews).",
+      "booking": {}
     },
     {
       "slug": "ryori-ryokan-seto",
