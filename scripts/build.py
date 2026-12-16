@@ -140,7 +140,7 @@ def area_page(site, area):
 
 def home_page(site, areas):
     items = "".join(
-        f'<li><a href="{a["slug"]}/">{e(a["name"])}</a> <span class="n">{len(ready(a))} inns</span></li>'
+        f'<li><a href="{a["slug"]}/">{e(a["name"])}</a> <span class="n">{len(ready(a))} inn{"s" if len(ready(a)) != 1 else ""}</span></li>'
         for a in areas if ready(a))
     body = f'''<h1>{e(site["name"])}</h1>
 <p class="catch">{e(site["tagline"])}</p>
