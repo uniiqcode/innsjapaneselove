@@ -193,8 +193,38 @@
     },
     {
       "slug": "minshuku-tomo",
-      "status": "todo",
-      "ja": "民宿 とも"
+      "status": "ready",
+      "ja": "民宿 とも",
+      "name": "Minshuku Tomo",
+      "where": "Ōshima Island, Imabari (Ehime)",
+      "lead": "A family-run minshuku by a small fishing harbour. Guests come for a huge, good-value dinner of local fish — and leave feeling they stayed with family.",
+      "google": {
+        "score": "4.3",
+        "count": 80,
+        "checked": "2026-12-17",
+        "read": "39 Japanese-language reviews from overnight guests (6 of them from Tripadvisor); only 8 are from the last 2 years, the rest up to 12 years old. We left out reviews in other languages"
+      },
+      "other_languages": "Among the reviews we looked at on Google Maps, one each was in English, Chinese and Korean — all 5 stars. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Dinner is a feast of local fish: sashimi, simmered, grilled and fried fish, and sea-bream rice to finish. Almost every guest says it was more than they could eat, and very good value.",
+        "Fried okoze (stonefish) is a highlight for several guests (three reviews).",
+        "If the portions worry you, there is a smaller dinner plan (three reviews).",
+        "A warm family welcome — grandmother, mother and father. Guests talk of being seen off at the door and of feeling at their grandmother’s house.",
+        "Rooms look over Tomoura, a small fishing harbour, with sunrise over the sea. Quiet at night, with lots of stars.",
+        "Dinner is often served in your room (five reviews) — easy with small children.",
+        "Covered parking for bicycles and motorbikes (three reviews).",
+        "Late arrivals were welcomed warmly (two reviews).",
+        "You can fish in the harbour in front (two reviews)."
+      ],
+      "caveat": [
+        "Old facilities.",
+        "The shared bath’s changing room was not always clean — hair, dust or a slow drain (three reviews, 3–9 years ago).",
+        "Trees once blocked the sea view from some rooms; a later review says they had been trimmed.",
+        "Most reviews are old: only 8 of the 39 we read are from the last 2 years."
+      ],
+      "solo": "Three of the Japanese-language reviews are from guests travelling alone. All were happy; two had dinner served in their room.",
+      "access": "At Tomoura harbour on Ōshima Island (Shimanami Kaido). A base for visiting Noshima, the island castle of the Murakami sea pirates (three reviews). Easiest by car or bicycle.",
+      "booking": {}
     },
     {
       "slug": "onomichi-seesaw",
