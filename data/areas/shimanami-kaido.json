@@ -51,8 +51,38 @@
     },
     {
       "slug": "ryokan-sawaki",
-      "status": "todo",
-      "ja": "旅館さわき"
+      "status": "ready",
+      "ja": "旅館さわき",
+      "name": "Ryokan Sawaki",
+      "where": "Ōmishima Island, Imabari (Ehime)",
+      "lead": "A family-run inn a short walk from Ōmishima’s great shrine. Guests come for a dinner of local fish so big that few can finish it — and for the cheerful staff.",
+      "google": {
+        "score": "4.5",
+        "count": 374,
+        "checked": "2026-12-17",
+        "read": "about 50 Japanese-language reviews with text, 28 of them from the last 12 months (reviews in other languages and one dinner-only visit left out). Almost all ratings below 4 stars are 3–10 years old"
+      },
+      "good": [
+        "Dinner is the star: a \"boat\" of fresh local sashimi, then grilled, simmered and fried fish, sea-bream rice and more. Nearly every review praises it, and many say they could not finish.",
+        "The fish is local to the Seto Inland Sea, mostly white-fleshed. There is no tuna (two reviews mention this, and the inn says it serves only local fish).",
+        "Warm, cheerful staff. The head server, Sachiko-san, is famous for her chat and jokes at dinner; many guests say she made their trip.",
+        "The inn drives guests to Mare Grassia Ōmishima, a nearby hot-spring bath, and gives discount or free tickets with a towel and shampoo set.",
+        "Clean and well kept, even though the building is old.",
+        "Made for cyclists on the Shimanami Kaido: bikes can be kept indoors, and tools are on hand.",
+        "Spacious tatami rooms.",
+        "Families with small children felt welcome; one family was given a private room for dinner."
+      ],
+      "caveat": [
+        "An old, Showa-era building. Guests call it old-fashioned — a big minshuku rather than a modern ryokan.",
+        "Some rooms have their own bath and toilet (recently renovated); others share toilets and washrooms. Check which room you are booking.",
+        "Dinner is almost all fish. Not for you if you do not eat fish.",
+        "Dinner is lively and chatty. If you want a quiet, formal meal, this may not be your style.",
+        "A few older reviews (4–8 years ago) found the rest of the meal plainer than the sashimi, or some dishes not warm.",
+        "There is no lift; the inn says so in a reply to a guest."
+      ],
+      "solo": "The Japanese-language reviews we read are from families, couples, friends and groups. We did not find one from a guest travelling alone.",
+      "access": "Near Ōyamazumi Shrine on Ōmishima Island (Shimanami Kaido); guests walk to the shrine and to a convenience store nearby (two reviews). The hot-spring bath is a short drive; the inn takes you. Easiest by car or bicycle.",
+      "booking": {}
     },
     {
       "slug": "ryokan-chaume",
