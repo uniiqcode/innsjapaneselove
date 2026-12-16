@@ -1,0 +1,83 @@
+{
+  "slug": "shimanami-kaido",
+  "name": "Shimanami Kaido",
+  "written": "2026-12-16",
+  "title": "Small inns on the Shimanami Kaido",
+  "intro": [
+    "The Shimanami Kaido is a road of about 70 km that links Onomichi in Hiroshima with Imabari in Ehime, crossing six islands of the Seto Inland Sea on a chain of bridges. It is one of Japan’s best-known cycling routes.",
+    "Along the way are small family-run inns that rarely appear in English. We read their Japanese-language reviews and sum up what guests say."
+  ],
+  "before_you_book": [
+    "Tattoos: many Japanese inns do not allow tattoos in shared baths. Our sources do not say what these inns do. Ask the inn, or look for a private bath.",
+    "Payment: small inns may take cash only. We have not checked this.",
+    "English: we have not checked whether the staff speak English. A short message in simple English or Japanese, or a translation app, usually helps.",
+    "Meals: at a ryokan or minshuku, dinner and breakfast are usually served at a set time. If you arrive late, tell the inn in advance.",
+    "Ferries and buses: most of these inns are reached by ferry or by the Shimanami Kaido road. Boats can stop in bad weather. Check the timetable on the day."
+  ],
+  "inns": [
+    {
+      "slug": "yuinoya-mitsubachi",
+      "status": "ready",
+      "ja": "結乃屋 MITSUBACHI",
+      "name": "Yuinoya MITSUBACHI",
+      "where": "Ōshima Island, Imabari (Ehime)",
+      "lead": "Right on the beach, with only three rooms. Fall asleep to the waves; the hosts' cooking is the other reason to come.",
+      "google": {
+        "score": "4.6",
+        "count": 129,
+        "checked": "2026-12-16",
+        "note": "this includes lunch and café visitors",
+        "read": "the 12 Japanese-language reviews from overnight guests (no rating below 4 stars; only 3 are from the last 2 years, the rest from 3–6 years ago)"
+      },
+      "good": [
+        "The sea is right outside. Almost every guest mentions hearing the waves from the room, and watching the calm water — and big ships passing — from the window.",
+        "Dinner and breakfast are carefully made, tasty and generous: sashimi, teppanyaki, fried dishes, hot pot, sea-bream rice. Nearly every review praises the food.",
+        "Only three groups a night, so it is quiet. Several guests had the inn to themselves.",
+        "The young couple who run it are warm and attentive, and guests with babies and small children felt especially well looked after.",
+        "Spacious tatami rooms; some were made by joining two rooms into one, with chairs by the window.",
+        "The baths are private: you book a time at check-in and use one by yourselves.",
+        "Good with small children: tatami everywhere, picture books, building blocks and board games.",
+        "Clean and well kept, guests say."
+      ],
+      "caveat": [
+        "No toilet or bath in the rooms; they are on the same floor, shared by up to three groups (two reviews say so).",
+        "You lay out your own futon (two reviews).",
+        "A simple, homely inn rather than a luxury stay.",
+        "By day it is also a café serving lunch (re-opened in July 2026), so other visitors come and go at lunchtime."
+      ],
+      "solo": "Most reviews are from couples and families; one solo guest also enjoyed the sound of the waves.",
+      "access": "Minamiura, Yoshiumi, Ōshima (Shimanami Kaido). Guests combined it with Kirōsan Observatory and cycling. Bicycles can be parked at the entrance. Easiest by car or bicycle.",
+      "booking": {}
+    },
+    {
+      "slug": "ryokan-sawaki",
+      "status": "todo",
+      "ja": "旅館さわき"
+    },
+    {
+      "slug": "ryokan-chaume",
+      "status": "todo",
+      "ja": "旅館 茶梅"
+    },
+    {
+      "slug": "ryori-ryokan-seto",
+      "status": "todo",
+      "ja": "料理旅館せと"
+    },
+    {
+      "slug": "setouchiso",
+      "status": "todo",
+      "ja": "瀬戸内荘"
+    },
+    {
+      "slug": "minshuku-tomo",
+      "status": "todo",
+      "ja": "民宿 とも"
+    },
+    {
+      "slug": "onomichi-seesaw",
+      "status": "todo",
+      "ja": "尾道やすらぎの宿しーそー"
+    }
+  ]
+}
