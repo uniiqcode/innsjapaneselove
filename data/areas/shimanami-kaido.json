@@ -5,7 +5,7 @@
   "title": "Small inns on the Shimanami Kaido",
   "intro": [
     "The Shimanami Kaido is a road of about 70 km that links Onomichi in Hiroshima with Imabari in Ehime, crossing six islands of the Seto Inland Sea on a chain of bridges. It is one of Japan’s best-known cycling routes.",
-    "Along the way are small family-run inns that rarely appear in English. We read their Japanese-language reviews and sum up what guests say."
+    "Along the way are small family-run inns that rarely appear in English. We read their Japanese-language reviews and sum up what guests say. The inns are listed in route order, from Onomichi to Imabari."
   ],
   "before_you_book": [
     "Tattoos: many Japanese inns do not allow tattoos in shared baths. Our sources do not say what these inns do. Ask the inn, or look for a private bath.",
@@ -16,37 +16,39 @@
   ],
   "inns": [
     {
-      "slug": "yuinoya-mitsubachi",
+      "slug": "onomichi-seesaw",
       "status": "ready",
-      "ja": "結乃屋 MITSUBACHI",
-      "name": "Yuinoya MITSUBACHI",
-      "where": "Ōshima Island, Imabari (Ehime)",
-      "lead": "Right on the beach, with only three rooms. Fall asleep to the waves; the hosts' cooking is the other reason to come.",
+      "ja": "尾道やすらぎの宿しーそー",
+      "name": "Onomichi Yasuragi no Yado Seesaw",
+      "where": "Mukaishima Island, Onomichi (Hiroshima)",
+      "lead": "A small inn on a hill across the water from Onomichi. From your window, ferries cross the channel and the town’s lights shimmer on the sea at night — a five-minute boat ride from the town itself.",
       "google": {
         "score": "4.6",
-        "count": 129,
-        "checked": "2026-12-16",
-        "note": "this includes lunch and café visitors",
-        "read": "the 12 Japanese-language reviews from overnight guests (no rating below 4 stars; only 3 are from the last 2 years, the rest from 3–6 years ago)"
+        "count": 139,
+        "checked": "2026-12-17",
+        "read": "33 Japanese-language reviews from overnight guests (2 of them from Tripadvisor); 19 are from the last 2 years. We left out 2 reviews that were not about a stay, and reviews in other languages"
       },
+      "other_languages": "Among the reviews we looked at on Google Maps, 3 were in English, 2 in Korean and 1 in German — all 5 stars. Guests from abroad like it too. We count these, but we write only from the Japanese-language reviews.",
       "good": [
-        "The sea is right outside. Almost every guest mentions hearing the waves from the room, and watching the calm water — and big ships passing — from the window.",
-        "Dinner and breakfast are carefully made, tasty and generous: sashimi, teppanyaki, fried dishes, hot pot, sea-bream rice. Nearly every review praises the food.",
-        "Only three groups a night, so it is quiet. Several guests had the inn to themselves.",
-        "The young couple who run it are warm and attentive, and guests with babies and small children felt especially well looked after.",
-        "Spacious tatami rooms; some were made by joining two rooms into one, with chairs by the window.",
-        "The baths are private: you book a time at check-in and use one by yourselves.",
-        "Good with small children: tatami everywhere, picture books, building blocks and board games.",
-        "Clean and well kept, guests say."
+        "The view. The inn looks across the Onomichi Channel to the town and its hills. Ferries cross all day, and at night the town’s lights are reflected in the calm water. Almost every review mentions it.",
+        "The staff make the most of it: they show you the view when you arrive, and at dinner they turn the lights off for a few minutes and talk you through the night view.",
+        "A common room with a table-tennis table and a panoramic view of Onomichi.",
+        "The ferry to Onomichi is about five minutes’ walk away and runs often, from early morning until about 10 pm. You can stay on a quiet island and still go out to eat in Onomichi.",
+        "Home-style food with local ingredients — not showy, but guests liked it. Breakfast includes fish grilled in sweet miso (saikyō-yaki) (three reviews).",
+        "The building is about 60 years old (it was once a company holiday house) but has been renovated and is kept very clean.",
+        "A friendly owner who loves bicycles and boats. Cyclists get good advice on routes, and there is space for bikes.",
+        "Staff point you to good local places to eat (two reviews).",
+        "Welcome messages and cat drawings along the path up to the inn (two reviews)."
       ],
       "caveat": [
-        "No toilet or bath in the rooms; they are on the same floor, shared by up to three groups (two reviews say so).",
-        "You lay out your own futon (two reviews).",
-        "A simple, homely inn rather than a luxury stay.",
-        "By day it is also a café serving lunch (re-opened in July 2026), so other visitors come and go at lunchtime."
+        "The inn is up a steep slope with steps, and there is no road to the door. Parking is at the bottom. Hard with heavy luggage, and not for people who cannot manage hills.",
+        "An old building: footsteps and voices carry between floors, and the inn asks guests to keep noise down. Families with small children and light sleepers should know this.",
+        "Some rooms have no toilet or bath of their own (two reviews).",
+        "The bath closes at 10 pm, with no morning bath (two reviews).",
+        "You lay out your own futon and sheets (two reviews), and two guests found the futons thin or old."
       ],
-      "solo": "Most reviews are from couples and families; one solo guest also enjoyed the sound of the waves.",
-      "access": "Minamiura, Yoshiumi, Ōshima (Shimanami Kaido). Guests combined it with Kirōsan Observatory and cycling. Bicycles can be parked at the entrance. Easiest by car or bicycle.",
+      "solo": "Three of the Japanese-language reviews are from guests travelling alone, one on a work trip. All three were happy.",
+      "access": "On Mukaishima Island, a five-minute ferry ride from Onomichi; the inn is about five minutes’ walk up from the ferry pier. Onomichi is the start of the Shimanami Kaido, and the inn is a good first or last night for cyclists.",
       "booking": {}
     },
     {
@@ -227,9 +229,38 @@
       "booking": {}
     },
     {
-      "slug": "onomichi-seesaw",
-      "status": "todo",
-      "ja": "尾道やすらぎの宿しーそー"
+      "slug": "yuinoya-mitsubachi",
+      "status": "ready",
+      "ja": "結乃屋 MITSUBACHI",
+      "name": "Yuinoya MITSUBACHI",
+      "where": "Ōshima Island, Imabari (Ehime)",
+      "lead": "Right on the beach, with only three rooms. Fall asleep to the waves; the hosts' cooking is the other reason to come.",
+      "google": {
+        "score": "4.6",
+        "count": 129,
+        "checked": "2026-12-16",
+        "note": "this includes lunch and café visitors",
+        "read": "the 12 Japanese-language reviews from overnight guests (no rating below 4 stars; only 3 are from the last 2 years, the rest from 3–6 years ago)"
+      },
+      "good": [
+        "The sea is right outside. Almost every guest mentions hearing the waves from the room, and watching the calm water — and big ships passing — from the window.",
+        "Dinner and breakfast are carefully made, tasty and generous: sashimi, teppanyaki, fried dishes, hot pot, sea-bream rice. Nearly every review praises the food.",
+        "Only three groups a night, so it is quiet. Several guests had the inn to themselves.",
+        "The young couple who run it are warm and attentive, and guests with babies and small children felt especially well looked after.",
+        "Spacious tatami rooms; some were made by joining two rooms into one, with chairs by the window.",
+        "The baths are private: you book a time at check-in and use one by yourselves.",
+        "Good with small children: tatami everywhere, picture books, building blocks and board games.",
+        "Clean and well kept, guests say."
+      ],
+      "caveat": [
+        "No toilet or bath in the rooms; they are on the same floor, shared by up to three groups (two reviews say so).",
+        "You lay out your own futon (two reviews).",
+        "A simple, homely inn rather than a luxury stay.",
+        "By day it is also a café serving lunch (re-opened in July 2026), so other visitors come and go at lunchtime."
+      ],
+      "solo": "Most reviews are from couples and families; one solo guest also enjoyed the sound of the waves.",
+      "access": "Minamiura, Yoshiumi, Ōshima (Shimanami Kaido). Guests combined it with Kirōsan Observatory and cycling. Bicycles can be parked at the entrance. Easiest by car or bicycle.",
+      "booking": {}
     }
   ]
 }
