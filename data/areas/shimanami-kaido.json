@@ -159,8 +159,37 @@
     },
     {
       "slug": "setouchiso",
-      "status": "todo",
-      "ja": "瀬戸内荘"
+      "status": "ready",
+      "ja": "瀬戸内荘",
+      "name": "Setouchi-so",
+      "where": "Ōshima Island, Imabari (Ehime)",
+      "lead": "An old Shōwa-era inn, kept spotless, with a dinner of local fish that guests rank as the reason to stay. Expect shared toilets and a nostalgic, staying-at-grandma’s feel.",
+      "google": {
+        "score": "4.4",
+        "count": 45,
+        "checked": "2026-12-17",
+        "read": "29 Japanese-language reviews from overnight guests (3 of them from Tripadvisor); 12 are from the last 2 years, the rest up to 13 years old. We left out reviews in other languages"
+      },
+      "other_languages": "Among the reviews we looked at on Google Maps, 8 were in English (3 of them from Trip.com) and 1 in Chinese — all 5 stars except the Chinese one with 4 stars. Guests from abroad like it too. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Dinner is what guests praise most: fresh sashimi, simmered and fried fish, soups and more.",
+        "On longer stays the dinner menu changes every day (two reviews).",
+        "The building is old, but guests keep saying how clean it is — rooms, corridors, even the shared washbasins.",
+        "A nostalgic, homely feel: polished wooden corridors, the smell of an old house; several guests say it was like staying with relatives or at their grandmother’s.",
+        "Kind, friendly owners and staff who tell you about places to visit.",
+        "Free self-service tea, coffee and water in the corridor (four reviews).",
+        "A garden courtyard (two reviews).",
+        "Quiet, down a lane off the main road (two reviews)."
+      ],
+      "caveat": [
+        "Toilets, washbasins and baths are shared. Not for you if you want a private bathroom.",
+        "Not for people who want modern privacy or are sensitive to noise (two reviews).",
+        "Payment options may be limited: an older review says JCB cards were not accepted, and a recent guest could pay only in cash or by a Japanese mobile-payment app. Bring cash.",
+        "Old, Shōwa-era facilities."
+      ],
+      "solo": "Five of the Japanese-language reviews are from guests travelling alone, some on work trips of several days. Four of the five were very happy.",
+      "access": "On Ōshima Island (Shimanami Kaido), down a quiet lane. Easiest by car or bicycle.",
+      "booking": {}
     },
     {
       "slug": "minshuku-tomo",
