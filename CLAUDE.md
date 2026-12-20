@@ -21,6 +21,7 @@
 - 県ではなく**場所**で分ける（`data/areas/<場所>.json`。例: `shimanami-kaido`）。外国の人は場所で探す（人の指摘）
 - 宿は `status: "ready"`（Google のクチコミで書いた）だけページにする。`todo` は出さない
 - `data/site.json` の `launched` が `false` の間は、全ページ noindex・サイトマップなし。公開を決めるのは人
+  - 2026-12-20 人の決定で `launched: true` にした（検索に出す。Google Search Console にはドメインで登録）
 - ロゴ・アイコンは決まったもの（木札にハート、背景は白、ハートは日の丸の赤 `#bc002d`、文字は藍色 `#1f3a5f`）
 
 ## リンク（まだ付けない）

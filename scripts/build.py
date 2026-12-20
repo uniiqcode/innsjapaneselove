@@ -33,7 +33,7 @@ def logo_html(site):
     return '<span class="logo"><b>Inns</b> JP <span class="heart">♥</span></span>'
 
 
-def layout(site, *, title, desc, path, body, crumbs):
+def layout(site, *, title, desc, path, body, crumbs, image=None):
     url = site["url"] + path
     depth = path.count("/")
     up = "../" * depth
@@ -60,8 +60,8 @@ def layout(site, *, title, desc, path, body, crumbs):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{site["url"]}assets/icon-512.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{site["url"]}{image or "assets/icon-512.png"}">
+<meta name="twitter:card" content="{"summary_large_image" if image else "summary"}">
 <link rel="icon" href="{up}assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="{up}assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
@@ -106,6 +106,10 @@ def inn_card(y, href):
 </article>'''
 
 
+def photo_file(area, y):
+    return area["photos"][y["photo"]]["file"] if y.get("photo") else None
+
+
 def photo_html(area, y, up="../../"):
     # 写真は自分で撮ったものだけ（Google・予約サイトの写真は使わない）。y は宿か地域
     if not y.get("photo"):
@@ -132,7 +136,7 @@ def inn_page(site, area, y):
 <section class="note"><h2>Before you book</h2><ul>{li(area["before_you_book"])}</ul></section>
 <p><a href="../">← More inns on the {e(area["name"])}</a></p>'''
     return layout(site, title=f'{y["name"]} — {area["name"]} | {site["name"]}',
-                  desc=y["lead"], path=f'{area["slug"]}/{y["slug"]}/', body=body,
+                  desc=y["lead"], path=f'{area["slug"]}/{y["slug"]}/', body=body, image=photo_file(area, y),
                   crumbs=[("Home", ""), (area["name"], f'{area["slug"]}/'), (y["name"], f'{area["slug"]}/{y["slug"]}/')])
 
 
@@ -146,7 +150,7 @@ def area_page(site, area):
 <p class="count">{len(inns)} inn{"s" if len(inns) != 1 else ""} so far. We add more as we read their reviews.</p>
 {cards}'''
     return layout(site, title=f'{area["title"]} | {site["name"]}', desc=area["intro"][0],
-                  path=f'{area["slug"]}/', body=body,
+                  path=f'{area["slug"]}/', body=body, image=photo_file(area, area),
                   crumbs=[("Home", ""), (area["name"], f'{area["slug"]}/')])
 
 
