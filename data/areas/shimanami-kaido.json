@@ -44,7 +44,7 @@
         "The inn is up a steep slope with steps, and there is no road to the door. Parking is at the bottom. Hard with heavy luggage, and not for people who cannot manage hills.",
         "An old building: footsteps and voices carry between floors, and the inn asks guests to keep noise down. Families with small children and light sleepers should know this.",
         "Some rooms have no toilet or bath of their own (two reviews).",
-          "You lay out your own futon and sheets (two reviews), and two guests found the futons thin or old."
+        "You lay out your own futon and sheets (two reviews), and two guests found the futons thin or old."
       ],
       "solo": "Three of the Japanese-language reviews are from guests travelling alone, one on a work trip. All three were happy.",
       "access": "On Mukaishima Island, a five-minute ferry ride from Onomichi; the inn is about five minutes’ walk up from the ferry pier. Onomichi is the start of the Shimanami Kaido, and the inn is a good first or last night for cyclists.",
@@ -84,7 +84,8 @@
       "solo": "The Japanese-language reviews we read are from families, couples, friends and groups. We did not find one from a guest travelling alone.",
       "access": "Near Ōyamazumi Shrine on Ōmishima Island (Shimanami Kaido); guests walk to the shrine and to a convenience store nearby (two reviews). The hot-spring bath is a short drive; the inn takes you. Easiest by car or bicycle.",
       "booking": {},
-      "other_languages": "Among the Google user reviews we looked at, 14 were in English and 1 in Chinese — all 5 stars except the Chinese one with 3 stars. Guests from abroad like it too. We count these, but we write only from the Japanese-language reviews."
+      "other_languages": "Among the Google user reviews we looked at, 14 were in English and 1 in Chinese — all 5 stars except the Chinese one with 3 stars. Guests from abroad like it too. We count these, but we write only from the Japanese-language reviews.",
+      "photo": "omishima"
     },
     {
       "slug": "ryokan-chaume",
@@ -118,7 +119,8 @@
       ],
       "solo": "The Japanese-language reviews we read are from couples, families and friends. We did not find one from a guest travelling alone.",
       "access": "On the approach road to Ōyamazumi Shrine on Ōmishima Island (Shimanami Kaido), a short walk to the shrine. A convenience store is about 5 minutes away on foot (three reviews). The hot-spring bath is a short drive; the inn takes you. The inn also serves lunch to non-guests (three reviews).",
-      "booking": {}
+      "booking": {},
+      "photo": "omishima"
     },
     {
       "slug": "ryori-ryokan-seto",
@@ -146,8 +148,8 @@
         "The inn was a filming location for the Japanese TV drama \"Subete wa N no Tame ni\" (two reviews)."
       ],
       "caveat": [
-          "Toilets and baths vary by room: some guests had a small bathroom in the room, others used shared toilets outside the room. The toilets are old-style, without a bidet seat (two reviews).",
-          "You hear ship engines and horns day and night. Most guests liked it; light sleepers should know.",
+        "Toilets and baths vary by room: some guests had a small bathroom in the room, others used shared toilets outside the room. The toilets are old-style, without a bidet seat (two reviews).",
+        "You hear ship engines and horns day and night. Most guests liked it; light sleepers should know.",
         "Old, simple facilities. Guests say the view and food make up for it.",
         "Breakfast is plain compared with dinner (two reviews).",
         "The way in is easy to miss: car navigation may end before you arrive, and the entrance is on a sharp bend (two reviews)."
@@ -183,7 +185,7 @@
       "caveat": [
         "Toilets, washbasins and baths are shared. Not for you if you want a private bathroom.",
         "Not for people who want modern privacy or are sensitive to noise (two reviews).",
-          "Old, Shōwa-era facilities."
+        "Old, Shōwa-era facilities."
       ],
       "solo": "Five of the Japanese-language reviews are from guests travelling alone, some on work trips of several days. Four of the five were very happy.",
       "access": "On Ōshima Island (Shimanami Kaido), down a quiet lane. Easiest by car or bicycle.",
@@ -206,7 +208,7 @@
       "good": [
         "Dinner is a feast of local fish: sashimi, simmered, grilled and fried fish, and sea-bream rice to finish. Almost every guest says it was more than they could eat, and very good value.",
         "Fried okoze (stonefish) is a highlight for several guests (three reviews).",
-          "A warm family welcome — grandmother, mother and father. Guests talk of being seen off at the door and of feeling at their grandmother’s house.",
+        "A warm family welcome — grandmother, mother and father. Guests talk of being seen off at the door and of feeling at their grandmother’s house.",
         "Rooms look over Tomoura, a small fishing harbour. Quiet at night, with lots of stars.",
         "Dinner is often served in your room (three reviews) — easy with small children.",
         "Covered parking for bicycles and motorbikes (three reviews).",
@@ -257,5 +259,14 @@
       "access": "Minamiura, Yoshiumi, Ōshima (Shimanami Kaido). Guests combined it with Kirōsan Observatory and cycling. Bicycles can be parked at the entrance. Easiest by car or bicycle.",
       "booking": {}
     }
-  ]
+  ],
+  "photos": {
+    "omishima": {
+      "file": "photos/omishima-oyamazumi-shrine.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The wooden gate of Ōyamazumi Shrine on Ōmishima Island, with a stone pillar carved with the shrine's name",
+      "caption": "Ōyamazumi Shrine on Ōmishima Island, a short walk from the inn. Photo: Inns Japanese Love."
+    }
+  }
 }

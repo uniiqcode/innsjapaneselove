@@ -106,11 +106,21 @@ def inn_card(y, href):
 </article>'''
 
 
+def photo_html(area, y):
+    # 写真は自分で撮ったものだけ（Google・予約サイトの写真は使わない）
+    if not y.get("photo"):
+        return ""
+    ph = area["photos"][y["photo"]]
+    return (f'<figure class="photo"><img src="../../{e(ph["file"])}" width="{ph["width"]}" height="{ph["height"]}" '
+            f'alt="{e(ph["alt"])}"><figcaption>{e(ph["caption"])}</figcaption></figure>')
+
+
 def inn_page(site, area, y):
     li = lambda xs: "".join(f"<li>{e(x)}</li>" for x in xs)
     body = f'''<article class="inn one">
 <p class="where">{e(y["where"])}</p>
 <h1>{e(y["name"])} <span lang="ja">{e(y["ja"])}</span></h1>
+{photo_html(area, y)}
 <p class="lead">{e(y["lead"])}</p>
 <p class="src">{rating_line(y["google"])}</p>
 {f'<p class="src">{e(y["other_languages"])}</p>' if y.get("other_languages") else ""}
