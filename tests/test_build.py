@@ -45,3 +45,19 @@ class TestSite(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPhotos(unittest.TestCase):
+    def test_photos_exist_without_metadata(self):
+        # 写真は site/ にあり、撮影場所などの情報（Exif）を消してある
+        for a in glob.glob(os.path.join(ROOT, "data", "areas", "*.json")):
+            area = build.load(a)
+            for y in area["inns"]:
+                if not y.get("photo"):
+                    continue
+                ph = area["photos"][y["photo"]]
+                path = os.path.join(ROOT, "site", ph["file"])
+                self.assertTrue(os.path.exists(path), path)
+                self.assertTrue(ph.get("alt") and ph.get("caption"), y["slug"])
+                with open(path, "rb") as f:
+                    self.assertNotIn(b"Exif", f.read(), path)
