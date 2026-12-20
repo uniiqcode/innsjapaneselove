@@ -106,12 +106,12 @@ def inn_card(y, href):
 </article>'''
 
 
-def photo_html(area, y):
-    # 写真は自分で撮ったものだけ（Google・予約サイトの写真は使わない）
+def photo_html(area, y, up="../../"):
+    # 写真は自分で撮ったものだけ（Google・予約サイトの写真は使わない）。y は宿か地域
     if not y.get("photo"):
         return ""
     ph = area["photos"][y["photo"]]
-    return (f'<figure class="photo"><img src="../../{e(ph["file"])}" width="{ph["width"]}" height="{ph["height"]}" '
+    return (f'<figure class="photo"><img src="{up}{e(ph["file"])}" width="{ph["width"]}" height="{ph["height"]}" '
             f'alt="{e(ph["alt"])}"><figcaption>{e(ph["caption"])}</figcaption></figure>')
 
 
@@ -141,6 +141,7 @@ def area_page(site, area):
     intro = "".join(f"<p>{e(p)}</p>" for p in area["intro"])
     cards = "\n".join(inn_card(y, f'{y["slug"]}/') for y in inns)
     body = f'''<h1>{e(area["title"])}</h1>
+{photo_html(area, area, "../")}
 <div class="intro">{intro}</div>
 <p class="count">{len(inns)} inn{"s" if len(inns) != 1 else ""} so far. We add more as we read their reviews.</p>
 {cards}'''
