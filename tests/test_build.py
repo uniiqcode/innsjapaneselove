@@ -52,7 +52,7 @@ class TestPhotos(unittest.TestCase):
         # 写真は site/ にあり、撮影場所などの情報（Exif）を消してある
         for a in glob.glob(os.path.join(ROOT, "data", "areas", "*.json")):
             area = build.load(a)
-            for y in area["inns"]:
+            for y in [area] + area["inns"]:
                 if not y.get("photo"):
                     continue
                 ph = area["photos"][y["photo"]]

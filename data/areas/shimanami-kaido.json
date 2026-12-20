@@ -277,6 +277,14 @@
       "height": 900,
       "alt": "The Kurushima-Kaikyō Bridge crossing small green islands in a blue sea, seen from a hilltop",
       "caption": "The Kurushima-Kaikyō Bridge from Kirosan Observatory Park on Ōshima Island. Photo: Inns Japanese Love."
+    },
+    "oshima_area": {
+      "file": "photos/oshima-kirosan-kurushima-bridge.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The Kurushima-Kaikyō Bridge crossing small green islands in a blue sea, seen from a hilltop",
+      "caption": "The Kurushima-Kaikyō Bridge, which links Ōshima Island to Imabari on Shikoku, seen from Kirosan Observatory Park. Photo: Inns Japanese Love."
     }
-  }
+  },
+  "photo": "oshima_area"
 }
