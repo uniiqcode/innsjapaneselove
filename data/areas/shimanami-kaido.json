@@ -48,7 +48,8 @@
       ],
       "solo": "Three of the Japanese-language reviews are from guests travelling alone, one on a work trip. All three were happy.",
       "access": "On Mukaishima Island, a five-minute ferry ride from Onomichi; the inn is about five minutes’ walk up from the ferry pier. Onomichi is the start of the Shimanami Kaido, and the inn is a good first or last night for cyclists.",
-      "booking": {}
+      "booking": {},
+      "photo": "mukaishima"
     },
     {
       "slug": "ryokan-sawaki",
@@ -156,7 +157,8 @@
       ],
       "solo": "The Japanese-language reviews we read are from families, couples and friends. We did not find one from a guest travelling alone.",
       "access": "On Hakatajima Island (Shimanami Kaido), facing the Funaori Strait and Ushima Island. There is parking. Easiest by car or bicycle.",
-      "booking": {}
+      "booking": {},
+      "photo": "hakatajima"
     },
     {
       "slug": "setouchiso",
@@ -284,6 +286,20 @@
       "height": 900,
       "alt": "The Kurushima-Kaikyō Bridge crossing small green islands in a blue sea, seen from a hilltop",
       "caption": "The Kurushima-Kaikyō Bridge, which links Ōshima Island to Imabari on Shikoku, seen from Kirosan Observatory Park. Photo: Inns Japanese Love."
+    },
+    "mukaishima": {
+      "file": "photos/mukaishima-onomichi-channel.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A small fishing harbour on the Onomichi side, with two bridges crossing the narrow channel to the green hills of Mukaishima Island",
+      "caption": "Looking across the Onomichi Channel to Mukaishima Island from the Onomichi side. Photo: Inns Japanese Love."
+    },
+    "hakatajima": {
+      "file": "photos/hakatajima-ushima-from-oshima.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Fast-moving tidal water and rocks in the foreground, with green wooded islands across the strait",
+      "caption": "Looking from Ōshima Island across the fast tidal water to Hakatajima and Ushima islands. Photo: Inns Japanese Love."
     }
   },
   "photo": "oshima_area"
