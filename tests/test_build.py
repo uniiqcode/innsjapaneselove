@@ -61,3 +61,40 @@ class TestPhotos(unittest.TestCase):
                 self.assertTrue(ph.get("alt") and ph.get("caption"), y["slug"])
                 with open(path, "rb") as f:
                     self.assertNotIn(b"Exif", f.read(), path)
+
+
+class TestLinks(unittest.TestCase):
+    # 予約リンクは Booking.com が主、Expedia が2つめ（2026-12-20 人の決定）。台帳の印が要る
+    def inn(self, links):
+        return {"slug": "t", "links": links}
+
+    def test_order_and_marks(self):
+        y = self.inn({"expedia": {"url": "https://www.expedia.com/x", "ledger": "L2"},
+                      "booking": {"url": "https://www.booking.com/x", "ledger": "L1"}})
+        self.assertEqual([n for n, _ in build.inn_links(y)], ["Booking.com", "Expedia"])
+        h = build.book_html(y)
+        self.assertEqual(h.count("Affiliate link"), 2)
+        self.assertIn('rel="sponsored nofollow noopener"', h)
+        self.assertLess(h.index("Booking.com"), h.index("Expedia"))
+
+    def test_needs_ledger_and_right_domain(self):
+        for links in ({"booking": {"url": "https://www.booking.com/x"}},
+                      {"booking": {"url": "https://evil.example/booking.com", "ledger": "L1"}},
+                      {"agoda": {"url": "https://www.agoda.com/x", "ledger": "L1"}}):
+            with self.assertRaises(ValueError):
+                build.inn_links(self.inn(links))
+
+    def test_no_links_no_section(self):
+        self.assertEqual(build.book_html(self.inn({})), "")
+
+    def test_footer_matches_links(self):
+        # リンクが1つも無い間は「広告なし」の文。あれば広告の表記に変わる
+        site = build.load(os.path.join(ROOT, "data", "site.json"))
+        areas = [build.load(p) for p in glob.glob(os.path.join(ROOT, "data", "areas", "*.json"))]
+        build.build()
+        with open(os.path.join(build.OUT, "index.html"), encoding="utf-8") as f:
+            h = f.read()
+        if build.has_links(areas):
+            self.assertIn("affiliate links. If you book", h)
+        else:
+            self.assertIn("no advertising or affiliate links", h)

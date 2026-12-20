@@ -34,3 +34,8 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:8px;font-siz
 .photo{margin:12px 0}
 .photo img{display:block;width:100%;height:auto;border-radius:12px}
 .photo figcaption{font-size:13px;color:var(--sub);margin-top:4px}
+.aff-note{font-size:14px;background:#fff7f0;border-left:3px solid #bc002d;padding:8px 10px}
+.booking ul{list-style:none;padding:0}
+.booking li{margin:8px 0}
+.book{display:inline-block;font-weight:600;padding:8px 14px;border:1px solid #1f3a5f;border-radius:6px;text-decoration:none}
+.aff{font-size:13px;color:var(--sub);margin-left:6px}

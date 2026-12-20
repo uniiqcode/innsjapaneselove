@@ -4,6 +4,9 @@
 - 材料は Google マップの日本語のクチコミだけ。楽天の点数・クチコミ・写真・リンクは使わない（affiliate-ops の docs/future/inbound.md）
 - status が "ready" の宿だけページにする（Google のクチコミで書いた宿）。"todo" は出さない
 - data/site.json の launched が false の間は、すべてのページを noindex にし、サイトマップを出さない
+- 予約のリンクは Booking.com を主、Expedia を2つめにする（2026-12-20 人の決定。京都・奈良・遍路も同じ）。
+  宿の "links" に {"booking": {"url", "ledger"}, "expedia": {...}} の形で、人が作って affiliate-ops の台帳に
+  記録したものだけを入れる（ledger は台帳の行の印）。AI は URL を作らない。リンクがある時だけ表記を出す
 """
 import datetime
 import glob
@@ -16,6 +19,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
 e = html.escape
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+# 予約サイトの並び（主 → 2つめ）と、リンクに使ってよいドメイン
+PARTNERS = [("booking", "Booking.com", ("booking.com",)), ("expedia", "Expedia", ("expedia.com",))]
+DISCLOSURE = ("Some links on this site are affiliate links. If you book through one, we may earn a commission. "
+              "We choose inns from Google Maps reviews, not from the booking sites.")
+NO_ADS = "This site has no advertising or affiliate links at the moment. If we add booking links, each one will be marked."
 
 
 def load(path):
@@ -33,7 +41,7 @@ def logo_html(site):
     return '<span class="logo"><b>Inns</b> JP <span class="heart">♥</span></span>'
 
 
-def layout(site, *, title, desc, path, body, crumbs, image=None):
+def layout(site, *, title, desc, path, body, crumbs, image=None, affiliate=False):
     url = site["url"] + path
     depth = path.count("/")
     up = "../" * depth
@@ -74,11 +82,12 @@ def layout(site, *, title, desc, path, body, crumbs, image=None):
 </div></header>
 <main class="wrap">
 <nav class="crumbs">{nav}</nav>
+{f'<p class="aff-note">Affiliate links on this page. {e(DISCLOSURE)}</p>' if affiliate else ""}
 {body}
 </main>
 <footer class="wrap">
   <p>{e(site["basis"])} We sum up, in our own words, what several guests say; we do not copy or translate individual reviews.</p>
-  <p>This site has no advertising or affiliate links at the moment. If we add booking links, each one will be marked.</p>
+  <p>{e(DISCLOSURE if site.get("_has_links") else NO_ADS)}</p>
   <p><a href="{up}about/">About this site</a></p>
 </footer>
 </body>
@@ -90,6 +99,37 @@ def rating_line(g):
     note = f"; {e(g['note'])}" if g.get("note") else ""
     return (f'Google Maps rating {e(g["score"])} from {g["count"]:,} reviews '
             f'(as of {en_date(g["checked"])}{note}). We read {e(g["read"])}.')
+
+
+def inn_links(y):
+    """宿の予約リンクを、主 → 2つめの順に返す。台帳の印が無いもの・ドメインが違うものは止める"""
+    out = []
+    for key, label, hosts in PARTNERS:
+        ln = (y.get("links") or {}).get(key)
+        if not ln:
+            continue
+        host = ln["url"].split("/")[2].lower() if ln["url"].startswith("https://") else ""
+        if not ln.get("ledger") or not any(host == h or host.endswith("." + h) for h in hosts):
+            raise ValueError(f'{y["slug"]}: {key} のリンクは台帳の印と正しいドメインが要る')
+        out.append((label, ln["url"]))
+    unknown = set(y.get("links") or {}) - {k for k, _, _ in PARTNERS}
+    if unknown:
+        raise ValueError(f'{y["slug"]}: 知らない予約サイト {sorted(unknown)}')
+    return out
+
+
+def has_links(areas):
+    return any(inn_links(y) for a in areas for y in ready(a))
+
+
+def book_html(y):
+    links = inn_links(y)
+    if not links:
+        return ""
+    items = "".join(
+        f'<li><a class="book" href="{e(u)}" rel="sponsored nofollow noopener" target="_blank">Check prices on {e(n)}</a> '
+        f'<span class="aff">Affiliate link</span></li>' for n, u in links)
+    return f'<section class="booking"><h2>Where to book</h2><ul>{items}</ul></section>'
 
 
 def ready(area):
@@ -132,11 +172,13 @@ def inn_page(site, area, y):
 <h2>What might not suit you</h2><ul>{li(y["caveat"])}</ul>
 <h2>Travelling alone</h2><p>{e(y["solo"])}</p>
 <h2>Getting there</h2><p>{e(y["access"])}</p>
+{book_html(y)}
 </article>
 <section class="note"><h2>Before you book</h2><ul>{li(area["before_you_book"])}</ul></section>
 <p><a href="../">← More inns on the {e(area["name"])}</a></p>'''
     return layout(site, title=f'{y["name"]} — {area["name"]} | {site["name"]}',
                   desc=y["lead"], path=f'{area["slug"]}/{y["slug"]}/', body=body, image=photo_file(area, y),
+                  affiliate=bool(inn_links(y)),
                   crumbs=[("Home", ""), (area["name"], f'{area["slug"]}/'), (y["name"], f'{area["slug"]}/{y["slug"]}/')])
 
 
@@ -176,7 +218,7 @@ def about_page(site):
 <p>"Japanese love" means these inns are praised in Japanese-language reviews. We cannot know the nationality of each reviewer.</p>
 <p>We have not stayed at every inn. Ratings and details change; check with the inn before you go.</p>
 <h2>Advertising</h2>
-<p>This site has no advertising or affiliate links at the moment. If we add booking links later, we may earn a commission when you book through them, and each link will be marked.</p>'''
+<p>{e(DISCLOSURE + " Each affiliate link is marked. Our main booking partner is Booking.com, and Expedia is our second; when an inn is on neither, we still write about it, without a link." if site.get("_has_links") else "This site has no advertising or affiliate links at the moment. If we add booking links later, we may earn a commission when you book through them, and each link will be marked.")}</p>'''
     return layout(site, title=f'About | {site["name"]}', desc=site["tagline"], path="about/",
                   body=body, crumbs=[("Home", ""), ("About", "about/")])
 
@@ -191,6 +233,7 @@ def write(rel, text):
 def build():
     site = load(os.path.join(ROOT, "data", "site.json"))
     areas = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data", "areas", "*.json")))]
+    site["_has_links"] = has_links(areas)
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, "site"), OUT)
