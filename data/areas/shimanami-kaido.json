@@ -189,7 +189,8 @@
       ],
       "solo": "Five of the Japanese-language reviews are from guests travelling alone, some on work trips of several days. Four of the five were very happy.",
       "access": "On Ōshima Island (Shimanami Kaido), down a quiet lane. Easiest by car or bicycle.",
-      "booking": {}
+      "booking": {},
+      "photo": "oshima"
     },
     {
       "slug": "minshuku-tomo",
@@ -223,7 +224,8 @@
       ],
       "solo": "Three of the Japanese-language reviews are from guests travelling alone. All were happy; two had dinner served in their room.",
       "access": "At Tomoura harbour on Ōshima Island (Shimanami Kaido). A base for visiting Noshima, the island castle of the Murakami sea pirates (three reviews). Easiest by car or bicycle.",
-      "booking": {}
+      "booking": {},
+      "photo": "oshima"
     },
     {
       "slug": "yuinoya-mitsubachi",
@@ -257,7 +259,8 @@
       ],
       "solo": "Most reviews are from couples and families; one solo guest also enjoyed the sound of the waves.",
       "access": "Minamiura, Yoshiumi, Ōshima (Shimanami Kaido). Guests combined it with Kirōsan Observatory and cycling. Bicycles can be parked at the entrance. Easiest by car or bicycle.",
-      "booking": {}
+      "booking": {},
+      "photo": "oshima"
     }
   ],
   "photos": {
@@ -267,6 +270,13 @@
       "height": 900,
       "alt": "The wooden gate of Ōyamazumi Shrine on Ōmishima Island, with a stone pillar carved with the shrine's name",
       "caption": "Ōyamazumi Shrine on Ōmishima Island, a short walk from the inn. Photo: Inns Japanese Love."
+    },
+    "oshima": {
+      "file": "photos/oshima-kirosan-kurushima-bridge.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The Kurushima-Kaikyō Bridge crossing small green islands in a blue sea, seen from a hilltop",
+      "caption": "The Kurushima-Kaikyō Bridge from Kirosan Observatory Park on Ōshima Island. Photo: Inns Japanese Love."
     }
   }
 }
