@@ -47,6 +47,40 @@
       "solo": "The Japanese-language reviews we read are from families, couples and friends. We did not find one that clearly says the guest stayed alone.",
       "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association), across the street from Higashi Honganji temple. Many reviews say it is easy to reach on foot from the station and handy for sightseeing.",
       "booking": {}
+    },
+    {
+      "slug": "seikoro",
+      "status": "ready",
+      "ja": "晴鴨樓",
+      "name": "Seikoro Ryokan",
+      "where": "By Gojō Bridge on the Kamo River (Higashiyama, Kyoto)",
+      "lead": "A long-established inn just off the Kamo River, in an old building full of Taishō-era charm and antiques. Guests praise the Kyoto kaiseki dinner served in their room, the wooden baths and the attentive room attendants.",
+      "google": {
+        "score": "4.8",
+        "count": 376,
+        "checked": "2026-12-21",
+        "read": "33 Japanese-language reviews with text, from the highest- and the lowest-rated pages; only 6 are from about the last 2 years, and most are 5–8 years old. We left out 1 dinner-only visit, 1 review that was not about a stay, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 26 were in English, 3 in Italian, 3 in French, 2 in Korean, 1 in Chinese and 1 in Spanish. Most are 5 stars; 12 of them are 4 stars or lower. Many recent reviews are from guests from abroad. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "The building itself. Almost every review mentions its history and atmosphere: polished corridors, Taishō-era style and old furniture and antiques collected over the years. Two reviews say it opened in 1831.",
+        "Old but very clean (4 reviews).",
+        "Dinner is Kyoto kaiseki, served in your room course by course, with seasonal ingredients (3 reviews name them). Many guests say it was delicious, and breakfast is praised too.",
+        "The baths are made of fragrant wood — hinoki or kōyamaki — and guests found them relaxing after a day of sightseeing.",
+        "Attentive, friendly room attendants (nakai-san) and staff. Guests enjoyed hearing stories about the inn and its furnishings.",
+        "Rooms look onto a small inner garden (4 reviews).",
+        "Dogs are welcome: 4 reviews are from guests who stayed with their dogs, and two say the rooms did not smell of dogs at all.",
+        "A good base for sightseeing: reviews mention walking to Kiyomizu-Gojō Station, Sanjūsangen-dō, Kiyomizu-dera and Gion."
+      ],
+      "caveat": [
+        "It is an old building, and that is the point. If you want a modern hotel, this is not it.",
+        "Most Japanese-language reviews are 5–8 years old; we found only 6 from about the last 2 years.",
+        "Dogs stay here. If you are allergic, ask the inn about your room.",
+        "It is by the Kamo River, not next to Kyoto Station. Plan a short train, bus or taxi ride from the station."
+      ],
+      "solo": "One Japanese-language review is from a guest who stayed alone on business and rated the service and food well. The rest are from couples, friends and families.",
+      "access": "Just south of Gojō Bridge, a short walk from the Kamo River; about 2 minutes on foot from Keihan Kiyomizu-Gojō Station (Kyoto City Tourism Association).",
+      "booking": {}
     }
   ]
 }
