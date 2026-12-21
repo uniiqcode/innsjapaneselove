@@ -1,0 +1,52 @@
+{
+  "slug": "kyoto-station",
+  "name": "Around Kyoto Station",
+  "written": "2026-12-22",
+  "title": "Small inns around Kyoto Station",
+  "intro": [
+    "North of Kyoto Station, between the station and the great temples of Higashi Honganji and Nishi Honganji, are quiet streets with small, old-style Japanese inns. You can walk to them from the station with your bags, and trains and buses to the rest of Kyoto start right here.",
+    "Most of these inns are listed by the Kyoto City Tourism Association as inns that keep Kyoto’s traditions — tatami rooms and Japanese meals. We read their Japanese-language reviews on Google Maps and sum up what guests say."
+  ],
+  "before_you_book": [
+    "Tattoos: many Japanese inns do not allow tattoos in shared baths. Our sources do not say what these inns do. Ask the inn, or look for a private bath.",
+    "Payment: we have not checked which cards or payment methods each inn takes.",
+    "English: we have not checked whether the staff speak English. A short message in simple English or Japanese, or a translation app, usually helps.",
+    "Meals: at a ryokan, dinner and breakfast are usually served at a set time. If you arrive late, tell the inn in advance.",
+    "Old buildings: many of these inns are in old wooden buildings with stairs. If stairs are hard for you, ask the inn about your room before you book."
+  ],
+  "photos": {},
+  "inns": [
+    {
+      "slug": "hokkaikan-ohanabo",
+      "status": "ready",
+      "ja": "京の宿 北海館 お花坊",
+      "name": "Kyo no Yado Hokkaikan Ohanabo",
+      "where": "Near Kyoto Station, across from Higashi Honganji (Shimogyō, Kyoto)",
+      "lead": "A small, old-style inn across the street from Higashi Honganji, a short walk from Kyoto Station. Guests remember the warm welcome from the okami (the landlady) and her staff, and a breakfast of handmade tofu and freshly made rolled omelette.",
+      "google": {
+        "score": "4.8",
+        "count": 315,
+        "checked": "2026-12-21",
+        "read": "25 Japanese-language reviews with text, from the highest- and the lowest-rated pages; 15 are from about the last 2 years. We left out 1 review that was not about a recent stay, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 5 were in English, 2 in Korean, 1 in Italian and 1 in Spanish — all 5 stars except one Korean review with 1 star. Guests from abroad like it too. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "The welcome. Almost every review praises the okami and her staff, many in kimono: cheerful, kind and attentive from check-in to check-out. Several guests call it the best inn they have stayed at.",
+        "Breakfast is a highlight: tofu (several say it is handmade), a freshly made rolled omelette and other Kyoto dishes; two reviews also mention nama-fu (wheat gluten).",
+        "Dinner is Kyoto-style: a seasonal kaiseki course, or sukiyaki with Ōmi beef. Portions are generous; several guests could not finish.",
+        "Seasonal flowers are arranged all around the inn and in the rooms (4 reviews).",
+        "Clean, well-kept tatami rooms and baths, with good toiletries and amenities (3 reviews mention the amenities).",
+        "Easy for families and special trips: guests came with elderly parents, for birthdays, honeymoons and anniversaries. Two reviews tell of a surprise from the staff.",
+        "The staff kept guests’ bags before check-in or after check-out (2 reviews), and two reviews mention rooms looking out on the temple or Kyoto Tower."
+      ],
+      "caveat": [
+        "An old building with stairs. Two reviews warn that the staircase is steep — take care if stairs are hard for you or you travel with small children.",
+        "School groups stay here too: 2 of the reviews we read were from school trips.",
+        "Low ratings are rare. The few with comments are 9–11 years old (steep stairs, and one guest bitten by mites)."
+      ],
+      "solo": "The Japanese-language reviews we read are from families, couples and friends. We did not find one that clearly says the guest stayed alone.",
+      "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association), across the street from Higashi Honganji temple. Many reviews say it is easy to reach on foot from the station and handy for sightseeing.",
+      "booking": {}
+    }
+  ]
+}
