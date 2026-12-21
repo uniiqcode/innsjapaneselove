@@ -110,6 +110,34 @@
       "solo": "We did not find a recent Japanese-language review from a guest who stayed alone.",
       "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association), near Higashi Honganji temple.",
       "booking": {}
+    },
+    {
+      "slug": "matsubaya",
+      "status": "ready",
+      "ja": "松葉家旅館",
+      "name": "Matsubaya Ryokan",
+      "where": "Near Kyoto Station, by Higashi Honganji (Shimogyō, Kyoto)",
+      "lead": "A long-running inn by the gate of Higashi Honganji, open since 1884 and rebuilt in 2008 (Kyoto City Tourism Association). Simple tatami rooms, friendly staff and an easy walk to Kyoto Station. Most of its recent Google reviews are written by guests from abroad.",
+      "google": {
+        "score": "4.6",
+        "count": 405,
+        "checked": "2026-12-21",
+        "read": "13 Japanese-language reviews with text, from the highest- and the lowest-rated pages; 6 are from about the last 2 years, and many are 7–10 years old. We left out 5 reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 30 were in English, 6 in Korean, 5 in Spanish, 3 in French, 2 each in German and Italian, and 1 each in Russian, Portuguese, Turkish and Chinese. Most are 5 or 4 stars; 12 are 3 stars or lower. Guests from abroad write most of the recent reviews. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Kind, friendly staff: the voice that comes up most often (6 reviews), for the front desk and the owner alike.",
+        "A handy location: 2 reviews give about 5–8 minutes on foot to Gojō subway station and about 10 minutes to Kyoto Station; a third simply calls the access good.",
+        "Comfortable futons (2 reviews) and a tasty breakfast (2 reviews; one says you can choose Japanese or Western)."
+      ],
+      "caveat": [
+        "Small rooms: 4 reviews say the room was small or cramped, and one was a 3-mat room. Room types vary, so check the size before you book.",
+        "Not every room has its own bath: 2 reviews describe shared showers (one with a tub) and a private bath you can rent for an extra charge.",
+        "Many of the Japanese-language reviews are old; only 6 of the 13 we read are from about the last 2 years."
+      ],
+      "solo": "One recent Japanese-language review is from a guest who stayed alone on business in a single tatami room, used the free shared shower, and would stay again.",
+      "access": "About a 10-minute walk from JR Kyoto Station (Kyoto City Tourism Association), near Higashi Honganji temple. Two reviews give about 5–8 minutes on foot to Gojō station on the Karasuma subway line.",
+      "booking": {}
     }
   ]
 }
