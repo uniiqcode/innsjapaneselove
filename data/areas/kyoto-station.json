@@ -138,6 +138,36 @@
       "solo": "One recent Japanese-language review is from a guest who stayed alone on business in a single tatami room, used the free shared shower, and would stay again.",
       "access": "About a 10-minute walk from JR Kyoto Station (Kyoto City Tourism Association), near Higashi Honganji temple. Two reviews give about 5–8 minutes on foot to Gojō station on the Karasuma subway line.",
       "booking": {}
+    },
+    {
+      "slug": "ryokufuso",
+      "status": "ready",
+      "ja": "緑風荘",
+      "name": "Ryokufuso",
+      "where": "North-west of Kyoto Station, on Nishinotōin-dōri (Shimogyō, Kyoto)",
+      "lead": "A larger, family-friendly ryokan in a modern building, with dinner and breakfast in the Japanese style. Japanese-language reviews return again and again to two things: warm, friendly staff and good food.",
+      "google": {
+        "score": "4.6",
+        "count": 483,
+        "checked": "2026-12-21",
+        "read": "25 Japanese-language reviews with text, from the highest- and the lowest-rated pages; 6 are from about the last 2 years, and most are 4–10 years old. We left out 1 review too short to tell, about 12 reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 18 were in English, 4 in Korean, 3 in German, 2 each in Italian and French, and 1 each in Spanish, Catalan, Turkish and Thai. 18 are 5 stars and 15 are 3 stars or lower. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Warm, friendly staff: by far the most common voice (18 reviews). Several mention help with luggage, and one says the staff were kind to guests who spoke little Japanese.",
+        "The food: 17 reviews praise the meals. Two mention both a Kyoto kaiseki dinner and a meat course; others praise the Japanese breakfast.",
+        "Good for families: 8 of the reviews are from family trips, and 2 say the staff looked after their children.",
+        "Parking at the inn (6 reviews); 3 say they could leave the car before check-in or after check-out and sightsee by bus.",
+        "People come back: 3 reviews are from guests on their second, fifth or regular stay."
+      ],
+      "caveat": [
+        "Some rooms and the large bath feel dated (3 reviews), and one guest found the room a little cramped once the futons were laid out.",
+        "Opinions on the large bath are mixed: 2 reviews praise it, one calls it small, and one notes there is no outdoor bath. Rooms have their own bath too (2 reviews).",
+        "Most of the Japanese-language reviews are old; only 6 of the 25 we read are from about the last 2 years."
+      ],
+      "solo": "We did not find a Japanese-language review that clearly says the guest stayed alone.",
+      "access": "About a 15-minute walk or a 5-minute taxi ride from JR Kyoto Station; the city bus stop Nishinotōin Rokujō is right in front, and Gojō subway station is about 0.8 km away (Kyoto City Tourism Association).",
+      "booking": {}
     }
   ]
 }
