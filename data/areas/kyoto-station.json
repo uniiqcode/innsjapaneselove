@@ -81,6 +81,35 @@
       "solo": "One Japanese-language review is from a guest who stayed alone on business and rated the service and food well. The rest are from couples, friends and families.",
       "access": "Just south of Gojō Bridge, a short walk from the Kamo River; about 2 minutes on foot from Keihan Kiyomizu-Gojō Station (Kyoto City Tourism Association).",
       "booking": {}
+    },
+    {
+      "slug": "izuyasu",
+      "status": "ready",
+      "ja": "料理旅宿 井筒安",
+      "name": "Ryori Ryoshuku Izuyasu",
+      "where": "Near Kyoto Station, by Higashi Honganji (Shimogyō, Kyoto)",
+      "lead": "A ryokan known for its cooking, in an old Kyoto townhouse near Higashi Honganji. The seventh-generation owner is also the chef, and his seasonal kaiseki is the reason many people come — some just for a meal.",
+      "google": {
+        "score": "4.7",
+        "count": 154,
+        "checked": "2026-12-21",
+        "read": "22 Japanese-language reviews with text, from the highest- and the lowest-rated pages. Only 8 are from overnight stays (2 from about the last 2 years); 9 are from people who came only for a meal, and we use those only for the food. We left out 2 stays from long ago, 3 reviews too short to tell, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 26 were in English, 1 in Portuguese and 1 in French. Most are 5 or 4 stars; 3 English reviews are 3 stars or lower. Guests from abroad make up most of the recent reviews. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "The food. The seventh-generation owner is the chef; his kaiseki follows the 24 seasonal divisions of the old calendar, and he or the staff explain each dish. Guests and diners alike call it beautiful and delicious.",
+        "Time with the owner: several reviews mention his stories about the inn, its history and the art on its walls after the meal.",
+        "An old Kyoto townhouse with fine art and old furnishings — folding screens, hanging scrolls and antiques (3 reviews). Two reviews say it dates from 1839.",
+        "Polite, warm service that guests describe as true omotenashi (3 of the stay reviews)."
+      ],
+      "caveat": [
+        "Few Japanese-language reviews are from overnight guests (8 of the 22 we read), and only 2 of those are from about the last 2 years. Most recent reviews are in other languages.",
+        "An old building: 3 of the 8 stay reviews mention a problem with it — cold, a smell in the room, or a slow drain — each in a different review.",
+        "This is a dining inn first. If you want a big bath or hotel-style facilities, it may not suit you."
+      ],
+      "solo": "We did not find a recent Japanese-language review from a guest who stayed alone.",
+      "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association), near Higashi Honganji temple.",
+      "booking": {}
     }
   ]
 }
