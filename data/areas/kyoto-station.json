@@ -349,6 +349,35 @@
       "solo": "We did not find a recent Japanese-language review from a guest who stayed alone.",
       "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association). The inn's English website (checked 22 December 2026) says check-in is 3 pm and check-out 10 am; the door is locked at midnight, so tell the inn if you will be out later; the 7th-floor bath is open 4 pm to 12:30 am; and luggage can be left before check-in or after check-out.",
       "booking": {}
+    },
+    {
+      "slug": "kyoraku",
+      "status": "ready",
+      "ja": "京らく",
+      "name": "Ryokan Kyoraku",
+      "where": "North of Kyoto Station, near Higashi Honganji (Shimogyō, Kyoto)",
+      "lead": "A small, room-only ryokan about 7 minutes' walk from Kyoto Station. Few Japanese-language reviews exist, so this page gives only the facts we could confirm and the review numbers.",
+      "google": {
+        "score": "4.7",
+        "count": 98,
+        "checked": "2026-12-21",
+        "read": "Only 2 Japanese-language reviews with text (6 and 9 years old, both 5 stars), too few to sum up. We did not count reviews imported from Tripadvisor, 1 review that the owner says was about a different inn, or reviews with no text"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 18 were in English (15 at 5 stars, 1 at 4 and 2 at 3), and 1 each in Chinese, Italian and Spanish (all 5 stars). We count these, but we write only from Japanese-language reviews, and there are too few of those here.",
+      "good": [
+        "Close to Kyoto Station: about a 7-minute walk from the North Central Exit (Kyoto City Tourism Association).",
+        "We have too few Japanese-language reviews to say what guests praise. The rating on Google is high (4.7), mostly from reviews in other languages."
+      ],
+      "caveat": [
+        "Curfew: from 11 pm to 6:30 am you cannot go out (the inn's website).",
+        "No meals: meals are currently not served (the inn's website).",
+        "No smoking anywhere in the inn, and there is no smoking area (the inn's website).",
+        "Bookings are taken only through booking websites; the inn does not take bookings or questions by phone (the inn's website and the Kyoto City Tourism Association).",
+        "Kyoto's accommodation tax is not included in the room price and is paid at check-in (the inn's website)."
+      ],
+      "solo": "We did not find a Japanese-language review from a guest who stayed alone.",
+      "access": "About a 7-minute walk from the North Central Exit of JR Kyoto Station (Kyoto City Tourism Association). The inn's website (checked 22 December 2026) says check-in is 3 pm to 9 pm and check-out 6:30 am to 10 am.",
+      "booking": {}
     }
   ]
 }
