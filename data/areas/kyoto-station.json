@@ -320,6 +320,35 @@
       "solo": "One recent Japanese-language review is from a guest who stayed alone, room only, and praises the kind staff.",
       "access": "About a 10-minute walk from JR Kyoto Station towards Higashi Honganji (Kyoto City Tourism Association). There is also an annex (bekkan); this page is about the main building. 2 reviews mention parking next to the inn.",
       "booking": {}
+    },
+    {
+      "slug": "wakamiya",
+      "status": "ready",
+      "ja": "旅館 若みや",
+      "name": "Ryokan Wakamiya",
+      "where": "North-west of Kyoto Station, on Shichijō-dōri (Shimogyō, Kyoto)",
+      "lead": "A plain, old-style ryokan in a seven-storey building, 7 minutes' walk from Kyoto Station (Kyoto City Tourism Association), with 15 tatami rooms and a shared bath on the top floor (the inn's website). Simple and Shōwa-era in feel, with kind staff.",
+      "google": {
+        "score": "4.0",
+        "count": 57,
+        "checked": "2026-12-22",
+        "read": "13 Japanese-language reviews from overnight stays, from the highest- and the lowest-rated pages; 5 are from about the last 2 years, and many are short. We counted 2 school-trip reviews separately and did not use them. We left out 1 review from someone who was not a guest, 2 too short to tell, reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 4 were in English, 3 in Chinese, and 1 each in Italian and Korean. 6 are 5 stars and 3 are 3 stars or lower. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Kind, polite staff (5 reviews).",
+        "A shared large bath, on the 7th floor (3 reviews).",
+        "Generous food: 4 reviews praise the meals, and 2 say the portions, breakfast especially, are large."
+      ],
+      "caveat": [
+        "An old building with a Shōwa-era (mid-1900s) feel (5 reviews); one compares it to staying at your grandmother's house.",
+        "The food does not suit everyone: 2 recent reviews did not care for the breakfast.",
+        "Slow Wi-Fi (2 reviews).",
+        "Few detailed Japanese-language reviews: many are one line, and only 5 of the 13 we read are from about the last 2 years."
+      ],
+      "solo": "We did not find a recent Japanese-language review from a guest who stayed alone.",
+      "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association). The inn's English website (checked 22 December 2026) says check-in is 3 pm and check-out 10 am; the door is locked at midnight, so tell the inn if you will be out later; the 7th-floor bath is open 4 pm to 12:30 am; and luggage can be left before check-in or after check-out.",
+      "booking": {}
     }
   ]
 }
