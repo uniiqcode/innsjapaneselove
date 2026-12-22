@@ -168,6 +168,35 @@
       "solo": "We did not find a Japanese-language review that clearly says the guest stayed alone.",
       "access": "About a 15-minute walk or a 5-minute taxi ride from JR Kyoto Station; the city bus stop Nishinotōin Rokujō is right in front, and Gojō subway station is about 0.8 km away (Kyoto City Tourism Association).",
       "booking": {}
+    },
+    {
+      "slug": "towa",
+      "status": "ready",
+      "ja": "都和旅館",
+      "name": "Towa Ryokan",
+      "where": "North of Kyoto Station, near Nishi Honganji (Shimogyō, Kyoto)",
+      "lead": "A small ryokan known for its food and its warm welcome, with 12 tatami rooms in the main building and a separate tea-house annex you can rent as a whole (Kyoto City Tourism Association). It also serves meals to people who are not staying.",
+      "google": {
+        "score": "4.5",
+        "count": 135,
+        "checked": "2026-12-22",
+        "read": "20 Japanese-language reviews from overnight stays, from the highest- and the lowest-rated pages; 6 are from about the last 2 years. 3 more are from people who came only for a meal, and we use those only for the food. We left out 6 reviews from school trips, 2 from tea gatherings, 1 from a neighbour who never stayed, 1 too short to tell, reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 13 were in English, 2 each in French and Korean, and 1 each in Spanish and Italian. Most are 5 or 4 stars; 4 are 3 stars or lower. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Warm, careful service: the most common voice (15 of the stay reviews), from the greeting at the door to the explanation of the room.",
+        "The food: 13 stay reviews praise it, and 3 mention the grilled fish at breakfast. Dinner can be served in your room. The Kyoto City Tourism Association listing also mentions a vegan kaiseki with no animal products; ask for it when you book.",
+        "A welcome cup of matcha or roasted tea with a sweet on arrival (3 reviews).",
+        "A separate townhouse-style annex for one group (3 reviews): one family describes a Japanese-style ground floor, a Western-style upper floor and a ceramic bath."
+      ],
+      "caveat": [
+        "An older building: 3 reviews say parts of it feel old (one mentions the lift), and 3 say the shared bath is small.",
+        "Not everyone loves the food: 2 Japanese-language reviews (one stay, one lunch) found it below what they expected.",
+        "From the inn's own website (checked 22 December 2026): check-in is 3 pm to 10 pm and check-out by 10 am; there is no curfew once you have your key; the shared bath is in the basement."
+      ],
+      "solo": "Two Japanese-language reviews are from guests who stayed alone (about 2–3 years ago). Both praise the service and the breakfast; one chose the inn because it takes solo guests and has a shared bath.",
+      "access": "About an 8-minute walk from JR Kyoto Station (Kyoto City Tourism Association); the inn's website says about 7 minutes from exit C6 of the Porta underground mall. Near Nishi Honganji temple.",
+      "booking": {}
     }
   ]
 }
