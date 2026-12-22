@@ -259,6 +259,37 @@
       "solo": "Two recent Japanese-language reviews are from guests who stayed alone. Both liked how close it is to the station and to Higashi Honganji; one found the renovated room clean but wished the shared bath stayed open later.",
       "access": "About 5 minutes on foot from JR Kyoto Station (Kyoto City Tourism Association); reviews give 2 to 5 minutes. Near Kyoto Tower and Higashi Honganji temple.",
       "booking": {}
+    },
+    {
+      "slug": "nihonkan",
+      "status": "ready",
+      "ja": "日本館",
+      "name": "Ryokan Nihonkan",
+      "where": "In front of Kyoto Station, behind Yodobashi Camera (Shimogyō, Kyoto)",
+      "lead": "An old, simple, low-cost ryokan a few minutes from Kyoto Station, loved for its retro charm and its kind owners. Some rooms share a bath and toilet. Note the curfew: the door is locked at 11 pm.",
+      "google": {
+        "score": "4.3",
+        "count": 242,
+        "checked": "2026-12-22",
+        "read": "26 Japanese-language reviews from overnight stays, from the highest- and the lowest-rated pages; 12 are from about the last 2 years. We left out 1 review from someone who has not stayed, reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 7 were in English, 2 each in Italian and Chinese, and 1 each in Polish, Russian, French, Spanish and Korean. 8 are 5 stars and 8 are 1 or 2 stars. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Close to the station: 15 reviews praise the location; 3 give about 5 minutes on foot from Kyoto Station.",
+        "Good value for the price (12 reviews).",
+        "Old but clean: 12 reviews say the building is old but kept clean, including the shared bath and toilet. Many enjoy its retro, old-Kyoto feel, and 3 mention that the inn dates from the Meiji era (late 1800s).",
+        "Kind staff and owners (13 reviews), with small touches: Kyoto sweets in the room (3 reviews), keeping luggage before check-in or after check-out (3), and a coin laundry (3).",
+        "Popular with people travelling alone: 10 of the reviews are from solo guests."
+      ],
+      "caveat": [
+        "Curfew: the door is locked at 11 pm (Kyoto City Tourism Association). 4 reviews mention it; one says you cannot go in or out from 11 pm to 6:30 am, and one guest missed a night out because of it.",
+        "Some rooms share the bath and toilet (4 reviews stayed in such a room), and the bath is small (2 reviews).",
+        "Thin walls or noise from the street (3 reviews).",
+        "2 reviews found a staff member unhelpful or rude."
+      ],
+      "solo": "Many Japanese-language reviews (10) are from guests who stayed alone, several of them recently. They like the location, the price and the clean shared bath.",
+      "access": "About 5 minutes on foot from JR Kyoto Station (Kyoto City Tourism Association), near Higashi Honganji temple.",
+      "booking": {}
     }
   ]
 }
