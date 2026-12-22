@@ -197,6 +197,37 @@
       "solo": "Two Japanese-language reviews are from guests who stayed alone (about 2–3 years ago). Both praise the service and the breakfast; one chose the inn because it takes solo guests and has a shared bath.",
       "access": "About an 8-minute walk from JR Kyoto Station (Kyoto City Tourism Association); the inn's website says about 7 minutes from exit C6 of the Porta underground mall. Near Nishi Honganji temple.",
       "booking": {}
+    },
+    {
+      "slug": "shoei",
+      "status": "ready",
+      "ja": "湯の宿 松栄",
+      "name": "Yu no Yado Shoei",
+      "where": "West of Kyoto Station, near Umekōji Park (Shimogyō, Kyoto)",
+      "lead": "A renovated ryokan in a quiet residential street, best known for its large bath with a sauna and an open-air tub. The bath and the restaurant are also open to people who are not staying.",
+      "google": {
+        "score": "4.4",
+        "count": 614,
+        "checked": "2026-12-22",
+        "read": "20 Japanese-language reviews from overnight stays, from the highest- and the lowest-rated pages; 7 are from about the last 2 years. 6 more are from people who came only for the bath or a meal, and we use those only for the bath and the food. We left out 2 reviews too short or unclear to tell, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 7 were in English, 6 in Korean, 4 in French, 2 in Chinese, and 1 each in Italian, Spanish and Catalan. 18 are 5 stars and 4 are 1 star. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "The bath: praised in 13 of the stay reviews. Several mention the sauna, the open-air tub and a cold plunge bath.",
+        "Clean rooms (12 reviews). Several say the inn has been renovated, and one long-time guest says the renovated tatami rooms are spacious, with the toilet and bath in separate rooms.",
+        "Good, generous food (11 reviews); 3 say the portions are large. There is also a restaurant in the building that serves people who are not staying (3 reviews).",
+        "Friendly staff, especially at the front desk (13 reviews).",
+        "Two reviews from guests with limited mobility: one used the lift to reach the bath in a wheelchair; the other found the renovated room easy to use."
+      ],
+      "caveat": [
+        "Tattoos: the inn's own website (checked 22 December 2026) says guests with tattoos are asked not to use the large bath. Some recent reviews in other languages say they had no problem, but go by the inn's rule.",
+        "The bath is also open to day visitors, so you share it with the public; 3 reviews describe it as busy at times or mention other bathers' manners.",
+        "Not everyone was happy with the service: 2 reviews found some staff unfriendly.",
+        "It is a 25-minute walk from Kyoto Station. The nearest station is Umekōji-Kyōtonishi on the JR Sagano line, about 6 minutes on foot."
+      ],
+      "solo": "We did not find a Japanese-language review from a guest who stayed alone.",
+      "access": "About 6 minutes on foot from JR Umekōji-Kyōtonishi station or the Umekōji-kōen bus stop; about 25 minutes on foot or 10 minutes by taxi from JR Kyoto Station (Kyoto City Tourism Association). The inn's website says parking is free and must be booked; check-in is 4 pm to 10 pm, and there is no curfew.",
+      "booking": {}
     }
   ]
 }
