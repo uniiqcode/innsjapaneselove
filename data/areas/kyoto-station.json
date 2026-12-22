@@ -228,6 +228,37 @@
       "solo": "We did not find a Japanese-language review from a guest who stayed alone.",
       "access": "About 6 minutes on foot from JR Umekōji-Kyōtonishi station or the Umekōji-kōen bus stop; about 25 minutes on foot or 10 minutes by taxi from JR Kyoto Station (Kyoto City Tourism Association). The inn's website says parking is free and must be booked; check-in is 4 pm to 10 pm, and there is no curfew.",
       "booking": {}
+    },
+    {
+      "slug": "hifumi",
+      "status": "ready",
+      "ja": "ひふみ旅館",
+      "name": "Hifumi Ryokan",
+      "where": "Just north of Kyoto Station, by Kyoto Tower (Shimogyō, Kyoto)",
+      "lead": "A small, homely ryokan a few minutes' walk from Kyoto Station, known for big dinners and a yuba (tofu-skin) breakfast. Reviews are sharply divided: many praise the food and the staff, but recent reviews also report dust, and mix-ups at meals.",
+      "google": {
+        "score": "4.3",
+        "count": 236,
+        "checked": "2026-12-22",
+        "read": "26 Japanese-language reviews from overnight stays, from the highest- and the lowest-rated pages; 14 are from about the last 2 years. We counted 6 reviews from school trips (or a parent) separately and did not use them. We left out 2 reviews too short to tell, reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 8 were in English, 2 in French, and 1 each in Korean, Italian and Chinese. 10 are 5 stars and 3 are 2 stars or lower. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Very close to Kyoto Station: reviews give 2 to 5 minutes on foot (6 reviews), handy for a late arrival or an early train.",
+        "Generous, tasty food (9 reviews); 3 mention the yuba rice porridge at breakfast.",
+        "Kind, chatty staff (9 reviews), including help with sightseeing directions and keeping luggage after check-out (2 reviews).",
+        "Clean rooms: 7 reviews say the room or bath was clean, and 2 say the rooms have been renovated."
+      ],
+      "caveat": [
+        "Opinions are split, and recently too: of the 14 Japanese-language stay reviews from about the last 2 years, 7 give 5 stars and 7 give 1 to 3 stars.",
+        "Dust and dirt: 5 reviews (3 of them recent) complain of dust or an unclean room, futon or toilet.",
+        "Mix-ups at meals and between staff: 3 recent reviews describe meal times not kept, drinks or water missing, or a meal request made when booking that was not passed on. If you have a food allergy or special need, confirm it again on arrival.",
+        "Futons that were too heavy or too thin (3 reviews), and thin walls (3 reviews).",
+        "It also hosts school trips. The inn says in a reply to a review that some rooms have no private shower or bath, so check the room type when you book."
+      ],
+      "solo": "Two recent Japanese-language reviews are from guests who stayed alone. Both liked how close it is to the station and to Higashi Honganji; one found the renovated room clean but wished the shared bath stayed open later.",
+      "access": "About 5 minutes on foot from JR Kyoto Station (Kyoto City Tourism Association); reviews give 2 to 5 minutes. Near Kyoto Tower and Higashi Honganji temple.",
+      "booking": {}
     }
   ]
 }
