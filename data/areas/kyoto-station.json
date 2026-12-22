@@ -290,6 +290,36 @@
       "solo": "Many Japanese-language reviews (10) are from guests who stayed alone, several of them recently. They like the location, the price and the clean shared bath.",
       "access": "About 5 minutes on foot from JR Kyoto Station (Kyoto City Tourism Association), near Higashi Honganji temple.",
       "booking": {}
+    },
+    {
+      "slug": "takigawa",
+      "status": "ready",
+      "ja": "たき川旅館 本館",
+      "name": "Takigawa Ryokan (Main Building)",
+      "where": "North of Kyoto Station, near Higashi Honganji (Shimogyō, Kyoto)",
+      "lead": "An old-style ryokan in a traditional Japanese building, about 10 minutes' walk from Kyoto Station, with an annex for larger groups (Kyoto City Tourism Association). Guests remember the kind landlady and staff, and the hot-pot dinners.",
+      "google": {
+        "score": "4.3",
+        "count": 120,
+        "checked": "2026-12-22",
+        "read": "18 Japanese-language reviews from overnight stays, from the highest- and the lowest-rated pages; 7 are from about the last 2 years, and many are short. We counted 3 school-trip reviews separately and did not use them. We left out 2 reviews from people who did not stay, 1 too short to tell, reviews with no text, and reviews in other languages"
+      },
+      "other_languages": "Among the Google user reviews we looked at, 9 were in English, 3 in Italian, 2 in French and 1 in Spanish. 12 are 5 stars and 3 are 3 stars. We count these, but we write only from the Japanese-language reviews.",
+      "good": [
+        "Kind, warm staff and landlady (8 reviews).",
+        "Home-style dinners (5 reviews); 2 mention the sukiyaki.",
+        "An old-fashioned inn with a retro, Shōwa-era feel (4 reviews); one says it has been open for about 100 years.",
+        "Within walking distance of Kyoto Station (5 reviews; one gives 10 to 15 minutes).",
+        "Pets: 3 Japanese-language reviews (4 to 9 years old) say they stayed with a dog or a cat. We could not confirm the current rule, so ask the inn before you book."
+      ],
+      "caveat": [
+        "Few detailed Japanese-language reviews: many are one line, and only 7 of the 18 we read are from about the last 2 years.",
+        "Thin floors or walls (2 reviews; one stayed in the annex and could hear the room below). One recent review says the washroom, toilet and bath are shared, not in the room.",
+        "It also hosts school trips and club groups."
+      ],
+      "solo": "One recent Japanese-language review is from a guest who stayed alone, room only, and praises the kind staff.",
+      "access": "About a 10-minute walk from JR Kyoto Station towards Higashi Honganji (Kyoto City Tourism Association). There is also an annex (bekkan); this page is about the main building. 2 reviews mention parking next to the inn.",
+      "booking": {}
     }
   ]
 }
