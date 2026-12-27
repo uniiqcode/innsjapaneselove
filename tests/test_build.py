@@ -61,6 +61,11 @@ class TestPhotos(unittest.TestCase):
                 self.assertTrue(ph.get("alt") and ph.get("caption"), y["slug"])
                 with open(path, "rb") as f:
                     self.assertNotIn(b"Exif", f.read(), path)
+                # 一覧の縮小版もある（scripts/make_thumbs.py で作る）
+                thumb = os.path.join(ROOT, "site", build.thumb_file(ph["file"]))
+                self.assertTrue(os.path.exists(thumb), thumb)
+                with open(thumb, "rb") as f:
+                    self.assertNotIn(b"Exif", f.read(), thumb)
 
 
 class TestLinks(unittest.TestCase):

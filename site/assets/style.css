@@ -20,6 +20,9 @@ h2{font-size:19px;line-height:1.35;margin:22px 0 8px}
 .areas li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;margin:0 0 10px;font-size:19px}
 .areas .n{font-size:14px;color:var(--sub);margin-left:6px}
 .inn{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 16px;background:#fff}
+.inn::after{content:"";display:block;clear:both}
+.thumb{float:right;margin:2px 0 8px 12px}
+.thumb img{display:block;width:120px;height:90px;border-radius:8px;object-fit:cover}
 .inn.one{border:0;padding:0}
 .inn h2{margin:2px 0 6px;font-size:21px}
 .inn h2 a{text-decoration:none}

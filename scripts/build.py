@@ -136,9 +136,23 @@ def ready(area):
     return [y for y in area["inns"] if y.get("status") == "ready"]
 
 
-def inn_card(y, href):
+def thumb_html(area, y, href):
+    # 一覧の縮小版。写真がまだ無い宿は何も出さない（場所が空いて見えないように）
+    if not y.get("photo"):
+        return ""
+    ph = area["photos"][y["photo"]]
+    return (f'<a class="thumb" href="{href}" tabindex="-1" aria-hidden="true">'
+            f'<img src="../{e(thumb_file(ph["file"]))}" width="120" height="90" alt="" loading="lazy"></a>')
+
+
+def thumb_file(file):
+    d, name = os.path.split(file)
+    return f"{d}/thumbs/{name}"
+
+
+def inn_card(area, y, href):
     return f'''<article class="inn">
-<p class="where">{e(y["where"])}</p>
+{thumb_html(area, y, href)}<p class="where">{e(y["where"])}</p>
 <h2><a href="{href}">{e(y["name"])}</a> <span lang="ja">{e(y["ja"])}</span></h2>
 <p class="lead">{e(y["lead"])}</p>
 <p class="src">Google Maps {e(y["google"]["score"])} · {y["google"]["count"]:,} reviews · as of {en_date(y["google"]["checked"])}</p>
@@ -185,7 +199,7 @@ def inn_page(site, area, y):
 def area_page(site, area):
     inns = ready(area)
     intro = "".join(f"<p>{e(p)}</p>" for p in area["intro"])
-    cards = "\n".join(inn_card(y, f'{y["slug"]}/') for y in inns)
+    cards = "\n".join(inn_card(area, y, f'{y["slug"]}/') for y in inns)
     body = f'''<h1>{e(area["title"])}</h1>
 {photo_html(area, area, "../")}
 <div class="intro">{intro}</div>
