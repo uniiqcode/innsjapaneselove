@@ -14,7 +14,15 @@
     "Meals: at a ryokan, dinner and breakfast are usually served at a set time. If you arrive late, tell the inn in advance.",
     "Old buildings: many of these inns are in old wooden buildings with stairs. If stairs are hard for you, ask the inn about your room before you book."
   ],
-  "photos": {},
+  "photos": {
+    "hifumi": {
+      "file": "photos/kyoto-hifumi-entrance.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The front entrance of Hifumi Ryokan: two lattice doors under a canopy, a bonsai between them, and New Year flower arrangements on either side",
+      "caption": "The entrance of Hifumi Ryokan, a few minutes' walk north of Kyoto Station (December 2026; the New Year decorations are seasonal). Photo: Inns Japanese Love."
+    }
+  },
   "inns": [
     {
       "slug": "hokkaikan-ohanabo",
@@ -235,6 +243,7 @@
       "ja": "ひふみ旅館",
       "name": "Hifumi Ryokan",
       "where": "Just north of Kyoto Station, by Kyoto Tower (Shimogyō, Kyoto)",
+      "photo": "hifumi",
       "lead": "A small, homely ryokan a few minutes' walk from Kyoto Station, known for big dinners and a yuba (tofu-skin) breakfast. Reviews are sharply divided: many praise the food and the staff, but recent reviews also report dust, and mix-ups at meals.",
       "google": {
         "score": "4.3",
