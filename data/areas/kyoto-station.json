@@ -63,6 +63,13 @@
       "height": 900,
       "alt": "The entrance of Ryokan Wakamiya: lattice glass doors and a long purple noren curtain with the inn's name in white",
       "caption": "The entrance of Ryokan Wakamiya, on Shichijō-dōri (December 2026). Photo: Inns Japanese Love."
+    },
+    "tower": {
+      "file": "photos/kyoto-station-tower.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Kyoto Tower, white and red, rising above the bus terminal in front of Kyoto Station",
+      "caption": "Kyoto Tower, seen from the bus terminal in front of Kyoto Station (December 2026). Photo: Inns Japanese Love."
     }
   },
   "inns": [
@@ -436,5 +443,6 @@
       "booking": {},
       "photo": "kyoraku"
     }
-  ]
+  ],
+  "photo": "tower"
 }
