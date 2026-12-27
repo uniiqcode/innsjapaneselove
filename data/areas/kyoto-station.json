@@ -35,6 +35,13 @@
       "height": 900,
       "alt": "Ryokan Nihonkan on a street corner: a two-storey building with tiled walls, small balconies and two tall signboards reading Ryokan Nihonkan",
       "caption": "Ryokan Nihonkan, an old inn a few minutes' walk from Kyoto Station (December 2026). Photo: Inns Japanese Love."
+    },
+    "shoei": {
+      "file": "photos/kyoto-shoei-exterior.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Yu no Yado Shoei: a building with a tiled roof, wooden slats along the upper floor and a lit glass entrance with the inn's name board",
+      "caption": "Yu no Yado Shoei, in a quiet street near Umekōji Park (December 2026). Photo: Inns Japanese Love."
     }
   },
   "inns": [
@@ -249,7 +256,8 @@
       ],
       "solo": "We did not find a Japanese-language review from a guest who stayed alone.",
       "access": "About 6 minutes on foot from JR Umekōji-Kyōtonishi station or the Umekōji-kōen bus stop; about 25 minutes on foot or 10 minutes by taxi from JR Kyoto Station (Kyoto City Tourism Association). The inn's website says parking is free and must be booked; check-in is 4 pm to 10 pm, and there is no curfew.",
-      "booking": {}
+      "booking": {},
+      "photo": "shoei"
     },
     {
       "slug": "hifumi",
