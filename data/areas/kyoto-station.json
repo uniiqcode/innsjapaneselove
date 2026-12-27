@@ -21,6 +21,13 @@
       "height": 900,
       "alt": "The front entrance of Hifumi Ryokan: two lattice doors under a canopy, a bonsai between them, and New Year flower arrangements on either side",
       "caption": "The entrance of Hifumi Ryokan, a few minutes' walk north of Kyoto Station (December 2026; the New Year decorations are seasonal). Photo: Inns Japanese Love."
+    },
+    "kyoraku": {
+      "file": "photos/kyoto-kyoraku-entrance.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The front of Ryokan Kyoraku: a three-storey building with bamboo blinds on the balconies, a tiled roof over the entrance, a wooden name board and glass doors",
+      "caption": "The entrance of Ryokan Kyoraku, on a side street north of Kyoto Station (December 2026). Photo: Inns Japanese Love."
     }
   },
   "inns": [
@@ -386,7 +393,8 @@
       ],
       "solo": "We did not find a Japanese-language review from a guest who stayed alone.",
       "access": "About a 7-minute walk from the North Central Exit of JR Kyoto Station (Kyoto City Tourism Association). The inn's website (checked 22 December 2026) says check-in is 3 pm to 9 pm and check-out 6:30 am to 10 am.",
-      "booking": {}
+      "booking": {},
+      "photo": "kyoraku"
     }
   ]
 }
