@@ -56,6 +56,13 @@
       "height": 900,
       "alt": "The entrance of Ryokufuso: green noren curtains with the inn's mark hanging in a lit doorway, under a metal canopy, with the inn's name on a dark wooden wall",
       "caption": "The entrance of Ryokufuso, on Nishinotōin-dōri (December 2026). Photo: Inns Japanese Love."
+    },
+    "wakamiya": {
+      "file": "photos/kyoto-wakamiya-entrance.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The entrance of Ryokan Wakamiya: lattice glass doors and a long purple noren curtain with the inn's name in white",
+      "caption": "The entrance of Ryokan Wakamiya, on Shichijō-dōri (December 2026). Photo: Inns Japanese Love."
     }
   },
   "inns": [
@@ -396,7 +403,8 @@
       ],
       "solo": "We did not find a recent Japanese-language review from a guest who stayed alone.",
       "access": "About a 7-minute walk from JR Kyoto Station (Kyoto City Tourism Association). The inn's English website (checked 22 December 2026) says check-in is 3 pm and check-out 10 am; the door is locked at midnight, so tell the inn if you will be out later; the 7th-floor bath is open 4 pm to 12:30 am; and luggage can be left before check-in or after check-out.",
-      "booking": {}
+      "booking": {},
+      "photo": "wakamiya"
     },
     {
       "slug": "kyoraku",
