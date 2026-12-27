@@ -42,6 +42,13 @@
       "height": 900,
       "alt": "Yu no Yado Shoei: a building with a tiled roof, wooden slats along the upper floor and a lit glass entrance with the inn's name board",
       "caption": "Yu no Yado Shoei, in a quiet street near Umekōji Park (December 2026). Photo: Inns Japanese Love."
+    },
+    "towa": {
+      "file": "photos/kyoto-towa-entrance.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A narrow gravel path between tall bamboo fences, lit by small lanterns, leading to Towa Ryokan; a lit wooden post shows the inn's name",
+      "caption": "The bamboo-fenced path to Towa Ryokan, at dusk (December 2026). Photo: Inns Japanese Love."
     }
   },
   "inns": [
@@ -225,7 +232,8 @@
       ],
       "solo": "Two Japanese-language reviews are from guests who stayed alone (about 2–3 years ago). Both praise the service and the breakfast; one chose the inn because it takes solo guests and has a shared bath.",
       "access": "About an 8-minute walk from JR Kyoto Station (Kyoto City Tourism Association); the inn's website says about 7 minutes from exit C6 of the Porta underground mall. Near Nishi Honganji temple.",
-      "booking": {}
+      "booking": {},
+      "photo": "towa"
     },
     {
       "slug": "shoei",
